@@ -8531,6 +8531,16 @@
 				"Elkar",
 				"Luminous"
 			]
+		},
+		"Boreal": {
+			"BuyPrice": 20,
+			"BuyPriceType": "Gems",
+			"RequiredDragons": [
+				"Jadice"
+			],
+			"RequiredElements": [
+				"Air"
+			]
 		}
 	}
 }

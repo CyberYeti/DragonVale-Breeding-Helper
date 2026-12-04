@@ -29924,6 +29924,34 @@
 				"Available": "All"
 			},
 			"Goal": "This dragon heals!"
+		},
+		{
+			"Name": "Boreal",
+			"Rarity": "Epic",
+			"BreedingTime": "23 H",
+			"Description": "Look up at the edge of the horizon where the sky and earth touch, and in that dance of light and color you may see the boreal dragons! Wizards and witches everywhere are hypnotized by the splendor of these wintery beasts, as they marvel at their flight. To witness one in the flesh is a dream of many, but the luck of few!",
+			"ReleaseDate": "December 3, 2026",
+			"Order": 994,
+			"BuyPrice": 2400,
+			"BuyCurrency": "Gems",
+			"SellPrice": 2400000,
+			"SellCurrency": "DragonCash",
+			"HatchExperience": 2400000,
+			"LevelRequirement": 25,
+			"Elements": [
+				"Ornamental",
+				"Cold",
+				"Air"
+			],
+			"IsLimited": true,
+			"Pedestal": {
+				"BuyPrice": 0,
+				"BuyCurrency": "Gems"
+			},
+			"Traits": {
+				"Available": "All"
+			},
+			"Goal": "This dragon hypnotizes!"
 		}
 	]
 }

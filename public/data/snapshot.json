@@ -1,17 +1,17 @@
 {
   "meta": {
     "schemaVersion": 2,
-    "revision": "521eaa076a25",
+    "revision": "ae8c2cc64279",
     "source": "https://dragonvale.fandom.com",
     "license": "CC BY-SA 3.0",
     "pageRevisions": {
-      "Data:Dragons.json": 1761440,
-      "Data:BreedingHints.json": 1761444,
+      "Data:Dragons.json": 1761511,
+      "Data:BreedingHints.json": 1761467,
       "Data:Game.json": 1754925,
-      "Data:Dragonarium.json": 1761381,
-      "Data:Limited.json": 1761462
+      "Data:Dragonarium.json": 1761517,
+      "Data:Limited.json": 1761465
     },
-    "fetchedAt": "2026-12-03T07:38:29.875Z"
+    "fetchedAt": "2026-12-04T08:00:33.843Z"
   },
   "elements": [
     {
@@ -33650,6 +33650,41 @@
           }
         }
       ]
+    },
+    {
+      "name": "Boreal",
+      "wikiPage": "Boreal Dragon",
+      "rarity": "Epic",
+      "order": 994,
+      "elements": [
+        "Ornamental",
+        "Cold",
+        "Air"
+      ],
+      "breedingElements": [
+        "Ornamental",
+        "Cold",
+        "Air"
+      ],
+      "isLimited": true,
+      "traits": {
+        "kind": "all"
+      },
+      "canBeParent": true,
+      "image": "images/dragons/Boreal.png",
+      "routes": [
+        {
+          "kind": "bred",
+          "requirement": {
+            "parents": [
+              "Jadice"
+            ],
+            "elements": [
+              "Air"
+            ]
+          }
+        }
+      ]
     }
   ],
   "pages": [
@@ -34825,7 +34860,8 @@
         "Gingerbread",
         "Thaw",
         "Iceere",
-        "Kraka & Krummi"
+        "Kraka & Krummi",
+        "Boreal"
       ],
       "icon": "images/pages/Ornamental.png"
     },
@@ -35517,7 +35553,8 @@
         "Muspel",
         "Kraka & Krummi",
         "Magni",
-        "Eir"
+        "Eir",
+        "Boreal"
       ],
       "icon": "images/pages/Winter.png"
     },
