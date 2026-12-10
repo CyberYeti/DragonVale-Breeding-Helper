@@ -8541,6 +8541,14 @@
 			"RequiredElements": [
 				"Air"
 			]
+		},
+		"Alrune": {
+			"BuyPrice": 15,
+			"BuyPriceType": "Gems",
+			"RequiredDragons": [
+				"Ruin",
+				"Forge"
+			]
 		}
 	}
 }

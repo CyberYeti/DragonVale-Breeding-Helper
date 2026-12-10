@@ -29952,6 +29952,35 @@
 				"Available": "All"
 			},
 			"Goal": "This dragon hypnotizes!"
+		},
+		{
+			"Name": "Alrune",
+			"Rarity": "Rare",
+			"BreedingTime": "20 H",
+			"Description": "",
+			"ReleaseDate": "December 10, 2026",
+			"Order": 995,
+			"BuyPrice": 0,
+			"BuyCurrency": "Gems",
+			"SellPrice": 0,
+			"SellCurrency": "DragonCash",
+			"HatchExperience": 0,
+			"LevelRequirement": 25,
+			"Elements": [
+				"Metal",
+				"Cold",
+				"Fire",
+				"Dark"
+			],
+			"IsLimited": true,
+			"Pedestal": {
+				"BuyPrice": 0,
+				"BuyCurrency": "Gems"
+			},
+			"Traits": {
+				"Available": "All"
+			},
+			"Goal": ""
 		}
 	]
 }
