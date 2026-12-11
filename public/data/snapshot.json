@@ -1,17 +1,17 @@
 {
   "meta": {
     "schemaVersion": 2,
-    "revision": "b63d4ded1570",
+    "revision": "d5b31930234c",
     "source": "https://dragonvale.fandom.com",
     "license": "CC BY-SA 3.0",
     "pageRevisions": {
       "Data:Dragons.json": 1761545,
       "Data:BreedingHints.json": 1761546,
       "Data:Game.json": 1754925,
-      "Data:Dragonarium.json": 1761517,
+      "Data:Dragonarium.json": 1761556,
       "Data:Limited.json": 1761465
     },
-    "fetchedAt": "2026-12-10T22:57:44.168Z"
+    "fetchedAt": "2026-12-11T15:17:25.601Z"
   },
   "elements": [
     {
@@ -35589,7 +35589,8 @@
         "Kraka & Krummi",
         "Magni",
         "Eir",
-        "Boreal"
+        "Boreal",
+        "Alrune"
       ],
       "icon": "images/pages/Winter.png"
     },
