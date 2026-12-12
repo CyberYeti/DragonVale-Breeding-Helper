@@ -29957,14 +29957,14 @@
 			"Name": "Alrune",
 			"Rarity": "Rare",
 			"BreedingTime": "20 H",
-			"Description": "",
+			"Description": "Ages ago the alrune dragons' arrival was foretold by the wizards of old. Back then, it was nothing more than a myth, a legend told in bedtime stories. Now, the proof of their existence is quite literally carved in stone! The peculiar glowing symbols they carry inspire scholars and poets alike! But what secrets lie hidden within the markings? What ward or spell would they unleash? Do you dare venture close decipher them?",
 			"ReleaseDate": "December 10, 2026",
 			"Order": 995,
 			"BuyPrice": 0,
 			"BuyCurrency": "Gems",
-			"SellPrice": 0,
+			"SellPrice": 2100000,
 			"SellCurrency": "DragonCash",
-			"HatchExperience": 0,
+			"HatchExperience": 2100000,
 			"LevelRequirement": 25,
 			"Elements": [
 				"Metal",
@@ -29980,7 +29980,7 @@
 			"Traits": {
 				"Available": "All"
 			},
-			"Goal": ""
+			"Goal": "This dragon whispers secrets!"
 		}
 	]
 }
