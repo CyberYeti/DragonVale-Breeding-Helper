@@ -29965,7 +29965,7 @@
 			"SellPrice": 2100000,
 			"SellCurrency": "DragonCash",
 			"HatchExperience": 2100000,
-			"LevelRequirement": 25,
+			"LevelRequirement": 15,
 			"Elements": [
 				"Metal",
 				"Cold",

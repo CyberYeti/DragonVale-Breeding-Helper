@@ -1,17 +1,17 @@
 {
   "meta": {
     "schemaVersion": 2,
-    "revision": "dd11b322c0e7",
+    "revision": "367b5186bf53",
     "source": "https://dragonvale.fandom.com",
     "license": "CC BY-SA 3.0",
     "pageRevisions": {
-      "Data:Dragons.json": 1761566,
+      "Data:Dragons.json": 1761576,
       "Data:BreedingHints.json": 1761546,
       "Data:Game.json": 1754925,
       "Data:Dragonarium.json": 1761556,
-      "Data:Limited.json": 1761465
+      "Data:Limited.json": 1761568
     },
-    "fetchedAt": "2026-12-12T09:43:06.677Z"
+    "fetchedAt": "2026-12-13T04:35:21.837Z"
   },
   "elements": [
     {
