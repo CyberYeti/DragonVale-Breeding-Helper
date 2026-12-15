@@ -1,6 +1,6 @@
 {
   "source": "https://dragonvale.fandom.com",
-  "fetchedAt": "2026-12-13T04:35:21.837Z",
+  "fetchedAt": "2026-12-15T14:02:29.750Z",
   "license": "CC BY-SA 3.0",
   "pages": {
     "Data:Dragons.json": {
@@ -21,7 +21,7 @@
     },
     "Data:Limited.json": {
       "file": "Limited.json",
-      "revision": 1761568
+      "revision": 1761611
     }
   }
 }
