@@ -8549,6 +8549,14 @@
 				"Ruin",
 				"Forge"
 			]
+		},
+		"Loptr": {
+			"BuyPrice": 20,
+			"BuyPriceType": "Gems",
+			"RequiredDragons": [
+				"Ragnarok",
+				"Smoke"
+			]
 		}
 	}
 }

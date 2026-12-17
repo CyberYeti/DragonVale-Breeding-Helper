@@ -1,17 +1,17 @@
 {
   "meta": {
     "schemaVersion": 2,
-    "revision": "95fba2410b0e",
+    "revision": "53acd9bfac6d",
     "source": "https://dragonvale.fandom.com",
     "license": "CC BY-SA 3.0",
     "pageRevisions": {
-      "Data:Dragons.json": 1761576,
-      "Data:BreedingHints.json": 1761546,
+      "Data:Dragons.json": 1761630,
+      "Data:BreedingHints.json": 1761621,
       "Data:Game.json": 1754925,
       "Data:Dragonarium.json": 1761556,
-      "Data:Limited.json": 1761613
+      "Data:Limited.json": 1761624
     },
-    "fetchedAt": "2026-12-16T08:40:04.309Z"
+    "fetchedAt": "2026-12-17T22:11:47.714Z"
   },
   "elements": [
     {
@@ -33716,6 +33716,37 @@
             "parents": [
               "Ruin",
               "Forge"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Loptr",
+      "wikiPage": "Loptr Dragon",
+      "rarity": "Epic",
+      "order": 996,
+      "elements": [
+        "Apocalypse"
+      ],
+      "breedingElements": [
+        "Apocalypse",
+        "Fire",
+        "Air"
+      ],
+      "isLimited": true,
+      "traits": {
+        "kind": "all"
+      },
+      "canBeParent": true,
+      "image": "images/dragons/Loptr.png",
+      "routes": [
+        {
+          "kind": "bred",
+          "requirement": {
+            "parents": [
+              "Ragnarok",
+              "Smoke"
             ]
           }
         }

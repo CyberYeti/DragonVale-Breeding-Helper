@@ -29981,6 +29981,37 @@
 				"Available": "All"
 			},
 			"Goal": "This dragon whispers secrets!"
+		},
+		{
+			"Name": "Loptr",
+			"Rarity": "Epic",
+			"BreedingTime": "19 H",
+			"Description": "",
+			"ReleaseDate": "December 17, 2026",
+			"Order": 996,
+			"BuyPrice": 0,
+			"BuyCurrency": "Gems",
+			"SellPrice": 2250000,
+			"SellCurrency": "DragonCash",
+			"HatchExperience": 0,
+			"LevelRequirement": 25,
+			"Elements": [
+				"Apocalypse"
+			],
+			"BreedingElements": [
+				"Apocalypse",
+				"Fire",
+				"Air"
+			],
+			"IsLimited": true,
+			"Pedestal": {
+				"BuyPrice": 0,
+				"BuyCurrency": "Gems"
+			},
+			"Traits": {
+				"Available": "All"
+			},
+			"Goal": ""
 		}
 	]
 }
