@@ -29986,14 +29986,14 @@
 			"Name": "Loptr",
 			"Rarity": "Epic",
 			"BreedingTime": "19 H",
-			"Description": "",
+			"Description": "Mischief is in the making when a Loptr dragon is nearby - some wizards even say that its very breathing sounds like laughter. And what a unique beast it is, with its coils like rings around its neck! Be careful, though, as this is not a dragon one can toy with - powerful and majestic, it is not an easy one to tame... if it can be tamed at all! One thing is for certain: it's a sight to behold!",
 			"ReleaseDate": "December 17, 2026",
 			"Order": 996,
 			"BuyPrice": 0,
 			"BuyCurrency": "Gems",
 			"SellPrice": 2250000,
 			"SellCurrency": "DragonCash",
-			"HatchExperience": 0,
+			"HatchExperience": 2250000,
 			"LevelRequirement": 25,
 			"Elements": [
 				"Apocalypse"
@@ -30011,7 +30011,7 @@
 			"Traits": {
 				"Available": "All"
 			},
-			"Goal": ""
+			"Goal": "This dragon causes mischief!"
 		}
 	]
 }
