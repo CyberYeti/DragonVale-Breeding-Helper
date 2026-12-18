@@ -1,17 +1,17 @@
 {
   "meta": {
     "schemaVersion": 2,
-    "revision": "53acd9bfac6d",
+    "revision": "2c548970791d",
     "source": "https://dragonvale.fandom.com",
     "license": "CC BY-SA 3.0",
     "pageRevisions": {
       "Data:Dragons.json": 1761630,
       "Data:BreedingHints.json": 1761621,
       "Data:Game.json": 1754925,
-      "Data:Dragonarium.json": 1761556,
+      "Data:Dragonarium.json": 1761633,
       "Data:Limited.json": 1761624
     },
-    "fetchedAt": "2026-12-17T22:11:47.714Z"
+    "fetchedAt": "2026-12-18T05:32:01.756Z"
   },
   "elements": [
     {
@@ -33865,7 +33865,8 @@
         "Plagues",
         "Defflorescence",
         "Outworld",
-        "Muspel"
+        "Muspel",
+        "Loptr"
       ],
       "icon": "images/pages/Apocalypse.png"
     },
@@ -35621,7 +35622,8 @@
         "Magni",
         "Eir",
         "Boreal",
-        "Alrune"
+        "Alrune",
+        "Loptr"
       ],
       "icon": "images/pages/Winter.png"
     },
