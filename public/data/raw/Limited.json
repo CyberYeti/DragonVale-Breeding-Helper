@@ -3,8 +3,8 @@
 		"Turquoise": {
 			"countdown": "January 1, 2027"
 		},
-		"Autumn": {
-			"countdown": "December 21, 2026"
+		"Winter": {
+			"countdown": "March 20, 2027"
 		},
 		"Pyrite": {
 			"countdown": "January 15, 2027"
@@ -22,7 +22,11 @@
 			"countdown": "December 22, 2026"
 		}
 	},
-	"islandThemes": {},
+	"islandThemes": {
+		"Seasonal Theme": {
+			"countdown": "January 4, 2027"
+		}
+	},
 	"decorations": {
 		"Cryptocrystalline Talisman": {
 			"countdown": "January 1, 2027"
