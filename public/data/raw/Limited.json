@@ -41,10 +41,9 @@
 					"Cost": 22222,
 					"Breedable": false
 				},
-				"Loptr": {
+				"Jorm": {
 					"Currency": "Iceberries",
-					"Cost": 17170,
-					"countdown": "December 24, 2026"
+					"Cost": 19000
 				},
 				"Fubuki": {
 					"Currency": "Iceberries",

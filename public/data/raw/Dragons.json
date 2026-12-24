@@ -30012,6 +30012,38 @@
 				"Available": "All"
 			},
 			"Goal": "This dragon causes mischief!"
+		},
+		{
+			"Name": "Jorm",
+			"Rarity": "Epic",
+			"BreedingTime": "25 H",
+			"Description": "",
+			"ReleaseDate": "December 24, 2026",
+			"Order": 997,
+			"BuyPrice": 0,
+			"BuyCurrency": "Gems",
+			"SellPrice": 0,
+			"SellCurrency": "DragonCash",
+			"HatchExperience": 0,
+			"LevelRequirement": 0,
+			"Elements": [
+				"Apocalypse",
+				"Water"
+			],
+			"BreedingElements": [
+				"Apocalypse",
+				"Lightning",
+				"Water"
+			],
+			"IsLimited": true,
+			"Pedestal": {
+				"BuyPrice": 0,
+				"BuyCurrency": "Gems"
+			},
+			"Traits": {
+				"Available": "All"
+			},
+			"Goal": ""
 		}
 	]
 }

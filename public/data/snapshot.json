@@ -1,17 +1,17 @@
 {
   "meta": {
     "schemaVersion": 2,
-    "revision": "ad7bab873bc2",
+    "revision": "5beb689bd870",
     "source": "https://dragonvale.fandom.com",
     "license": "CC BY-SA 3.0",
     "pageRevisions": {
-      "Data:Dragons.json": 1761785,
-      "Data:BreedingHints.json": 1761621,
+      "Data:Dragons.json": 1761817,
+      "Data:BreedingHints.json": 1761819,
       "Data:Game.json": 1754925,
       "Data:Dragonarium.json": 1761633,
-      "Data:Limited.json": 1761808
+      "Data:Limited.json": 1761814
     },
-    "fetchedAt": "2026-12-22T23:14:34.714Z"
+    "fetchedAt": "2026-12-24T23:02:06.032Z"
   },
   "elements": [
     {
@@ -33747,6 +33747,40 @@
             "parents": [
               "Ragnarok",
               "Smoke"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Jorm",
+      "wikiPage": "Jorm Dragon",
+      "rarity": "Epic",
+      "order": 997,
+      "elements": [
+        "Apocalypse",
+        "Water"
+      ],
+      "breedingElements": [
+        "Apocalypse",
+        "Lightning",
+        "Water"
+      ],
+      "isLimited": true,
+      "traits": {
+        "kind": "all"
+      },
+      "canBeParent": true,
+      "image": null,
+      "routes": [
+        {
+          "kind": "bred",
+          "requirement": {
+            "parents": [
+              "Ouroboros"
+            ],
+            "elements": [
+              "Water"
             ]
           }
         }
