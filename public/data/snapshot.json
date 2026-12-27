@@ -1,17 +1,17 @@
 {
   "meta": {
     "schemaVersion": 2,
-    "revision": "29025fa7464b",
+    "revision": "be37a95a3c4c",
     "source": "https://dragonvale.fandom.com",
     "license": "CC BY-SA 3.0",
     "pageRevisions": {
-      "Data:Dragons.json": 1761822,
+      "Data:Dragons.json": 1761891,
       "Data:BreedingHints.json": 1761819,
       "Data:Game.json": 1754925,
       "Data:Dragonarium.json": 1761828,
       "Data:Limited.json": 1761831
     },
-    "fetchedAt": "2026-12-25T23:01:16.773Z"
+    "fetchedAt": "2026-12-27T05:55:16.411Z"
   },
   "elements": [
     {
@@ -33771,7 +33771,7 @@
         "kind": "all"
       },
       "canBeParent": true,
-      "image": null,
+      "image": "images/dragons/Jorm.png",
       "routes": [
         {
           "kind": "bred",

@@ -1,11 +1,11 @@
 {
   "source": "https://dragonvale.fandom.com",
-  "fetchedAt": "2026-12-25T23:01:16.773Z",
+  "fetchedAt": "2026-12-27T05:55:16.411Z",
   "license": "CC BY-SA 3.0",
   "pages": {
     "Data:Dragons.json": {
       "file": "Dragons.json",
-      "revision": 1761822
+      "revision": 1761891
     },
     "Data:BreedingHints.json": {
       "file": "BreedingHints.json",

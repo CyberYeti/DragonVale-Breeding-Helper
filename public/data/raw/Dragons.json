@@ -30017,15 +30017,15 @@
 			"Name": "Jorm",
 			"Rarity": "Epic",
 			"BreedingTime": "25 H",
-			"Description": "",
+			"Description": "At the edges of the deepest seas, underneath the coldest waves, sleep the beasts known as Jorm dragons. Lumi's grandfather loves to tell tales of wizards daring to brave the world so they can see one with their own eyes. They say that with its sheer size it could stir a tempest with a single flick of its tail, but despite its might, a jorm dragon prefers to take it slow and have a nap.",
 			"ReleaseDate": "December 24, 2026",
 			"Order": 997,
 			"BuyPrice": 0,
 			"BuyCurrency": "Gems",
 			"SellPrice": 2500000,
 			"SellCurrency": "DragonCash",
-			"HatchExperience": 0,
-			"LevelRequirement": 0,
+			"HatchExperience": 2500000,
+			"LevelRequirement": 25,
 			"Elements": [
 				"Apocalypse",
 				"Water"
@@ -30043,7 +30043,7 @@
 			"Traits": {
 				"Available": "All"
 			},
-			"Goal": ""
+			"Goal": "This dragon swirls!"
 		}
 	]
 }
